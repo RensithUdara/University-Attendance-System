@@ -23,4 +23,6 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 .env.example
-config.bat
+.env
+.env.local
+.env.production
